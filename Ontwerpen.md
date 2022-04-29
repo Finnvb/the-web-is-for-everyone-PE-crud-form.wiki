@@ -2,6 +2,8 @@ Ik heb voor dit project een Wireflow en een breakdown schets gemaakt. Ik heb bes
 
 ## Wireflow
 
+![Wireflow schets](https://user-images.githubusercontent.com/26089533/166057627-bd0978cb-e05e-4c60-b5b3-d85471b255a7.jpg)
+
 
 ## Breakdown
 
