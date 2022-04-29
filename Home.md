@@ -2,7 +2,7 @@
 
 
 - [Analyseren](https://github.com/Finnvb/the-web-is-for-everyone-PE-crud-form/wiki/Analyseren)
-- Ontwerpen 
+- [Ontwerpen](https://github.com/Finnvb/the-web-is-for-everyone-PE-crud-form/wiki/Ontwerpen)
 - Bouwen
 - Code
 - Onderzoek
