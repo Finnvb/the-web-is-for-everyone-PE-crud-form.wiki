@@ -6,4 +6,5 @@ Ik heb voor dit project een Wireflow en een breakdown schets gemaakt. Ik heb bes
 
 
 ## Breakdown
+![Breakdown schets](https://user-images.githubusercontent.com/26089533/166057717-ea8a7dc2-78e0-416b-951d-ddfd9ae936d9.jpg)
 
