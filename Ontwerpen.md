@@ -1,0 +1,7 @@
+Ik heb voor dit project een Wireflow en een breakdown schets gemaakt. Ik heb besloten om het design simpel te houden omdat de focus van dit project meer ligt op Progressive Enhancement. Ik heb een schets gemaakt van een form waarmee je een competentie kunt toevoegen aan de jeugdzorg API. Ook kun je een lijst van alle competenties zien. verder heb ik een loading, succes en error state geschetst. De loading state krijg je enkele secondes te zien zodra je op submit klikt. De succes en error state krijg je enkele secondes te zien na een succesvolle of mislukte submit poging naar de jeugdzorg API.
+
+## Wireflow
+
+
+## Breakdown
+
