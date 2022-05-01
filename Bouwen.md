@@ -1,0 +1,1 @@
+Ik begon met het opzetten van een node applicatie. Als eerste heb ik een Fireship tutorial gekeken waarin dat in 7 stappen wordt uitgelegd. Daarna heb ik de volgende dependencies voor het project geinstalleerd: `ejs`, `express`, `node-fetch` en `nodemon`. Vervolgens ben ik een standaard form gaan maken in ejs.
