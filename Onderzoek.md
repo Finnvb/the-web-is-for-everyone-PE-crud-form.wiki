@@ -1,4 +1,4 @@
-# Onderzoek
+# Introductie
 
 In dit onderzoek heb ik gedocumenteerd hoe de verschillende gebruikte technieken van HTML, CSS en JS worden ondersteund op verschillende browsers. Dit is belangrijk als je het Progressive Enhancement principe wilt toepassen op een website. Met behulp van https://caniuse.com/ heb ik onderzocht welke technieken mogelijk zijn op verschillende browsers.
 
@@ -43,3 +43,19 @@ Op de eerste versies van internet explorer, Firefox en Opera wordt transition ni
 ### grid
 C.I.U Score: `93.53%`
 Op oude versies van alle browsers wordt grid nog niet ondersteund. Ik heb daarom gekozen om geen grid te gebruiken voor het positioneren.
+
+## Javascript
+
+## fetch
+C.I.U Score: `93.65%`
+fetch wordt op eerste versies van veel browsers niet ondersteund en op internet explorer helemaal niet. Een techniek die je hiervoor in plaats voor zou kunnen gebruiken om wel met internet explorer te laten werken is om het via de server te laten afhandelen. 
+
+## addEventListener
+C.I.U Score: ` 96.56% `
+addEventListener wordt alleen niet ondersteund op eerste versies van internet explorer. Een oplossing hiervoor is om de `onclick` event handler te gebruiken.
+
+## querySelector
+C.I.U Score: `96.58%`
+Wordt niet ondersteund op de allereerste versies van internet explorer en firefox. Een oplossing hiervoor is om `getElementById` te gebruiken.
+
+Voor het declareren van variabelen kun je beter `var` gebruiken in plaats van `let`. `var` wordt voor het grootste gedeelte ondersteund op eerste versies van browsers en `let` niet.
