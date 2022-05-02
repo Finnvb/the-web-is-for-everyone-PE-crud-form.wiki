@@ -1,0 +1,1 @@
+In onderstaand onderzoek is onderzocht en gedocumenteerd hoe de verschillende gebruikte technieken worden ondersteund in verschillende internet browsers. Dit is een belangrijke stap in het proces van progressive enhancement toepassen op een website.
