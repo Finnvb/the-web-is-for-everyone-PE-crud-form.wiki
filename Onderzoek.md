@@ -1,3 +1,5 @@
-
+# Onderzoek
 
 In dit onderzoek heb ik gedocumenteerd hoe de verschillende gebruikte technieken van HTML, CSS en JS worden ondersteund op verschillende browsers. Dit is belangrijk als je het Progressive Enhancement principe wilt toepassen op een website. Het onderzoek heb ik met behulp van [caniuse]("https://caniuse.com/") gedaan.
+
+# HTML
