@@ -46,15 +46,15 @@ Op oude versies van alle browsers wordt grid nog niet ondersteund. Ik heb daarom
 
 ## Javascript
 
-## fetch
+### fetch
 C.I.U Score: `93.65%`
 fetch wordt op eerste versies van veel browsers niet ondersteund en op internet explorer helemaal niet. Een techniek die je hiervoor in plaats voor zou kunnen gebruiken om wel met internet explorer te laten werken is om het via de server te laten afhandelen. 
 
-## addEventListener
+### addEventListener
 C.I.U Score: ` 96.56% `
 addEventListener wordt alleen niet ondersteund op eerste versies van internet explorer. Een oplossing hiervoor is om de `onclick` event handler te gebruiken.
 
-## querySelector
+### querySelector
 C.I.U Score: `96.58%`
 Wordt niet ondersteund op de allereerste versies van internet explorer en firefox. Een oplossing hiervoor is om `getElementById` te gebruiken.
 
