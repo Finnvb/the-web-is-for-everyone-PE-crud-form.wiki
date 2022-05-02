@@ -1,3 +1,4 @@
 Ik begon met het opzetten van een node applicatie. Als eerste heb ik een Fireship tutorial gekeken waarin dat in 7 stappen wordt uitgelegd. Daarna heb ik de volgende dependencies voor het project geinstalleerd: `ejs`, `express`, `node-fetch` en `nodemon`. Vervolgens ben ik een form gaan maken in ejs. Ik heb ervoor gezorgd dat ik geen gebruik maak van flexbox en grid voor het positioneren van elementen omdat deze niet goed worden ondersteund op de eerste versies van browsers. Het ophalen en weergeven van data uit de API van jeugdzorg heb ik afgehandeld op de server.
 Ik heb de `Cutting the Mustard`-[techniek](https://snugug.com/musings/modern-cutting-the-mustard/) gebruikt met behulp van modules. Dit zorgt ervoor dat de browser herkent dat je modules gebruikt. En omdat je modules gebruikt krijg je gelijk toegang tot niewere javascript snufjes zoals let, fetch, arrow-functions etc.
-![afbeelding](https://user-images.githubusercontent.com/26089533/166310029-0c114f45-42c3-4a1a-bdad-a2177248ca62.png)
+<img  width="100px" src="https://user-images.githubusercontent.com/26089533/166310029-0c114f45-42c3-4a1a-bdad-a2177248ca62.png">
+![afbeelding]()
