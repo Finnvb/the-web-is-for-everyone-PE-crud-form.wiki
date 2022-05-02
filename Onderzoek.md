@@ -1,1 +1,3 @@
-In onderstaand onderzoek is onderzocht en gedocumenteerd hoe de verschillende gebruikte technieken worden ondersteund in verschillende internet browsers. Dit is een belangrijke stap in het proces van progressive enhancement toepassen op een website.
+
+
+In dit onderzoek heb ik gedocumenteerd hoe de verschillende gebruikte technieken van HTML, CSS en JS worden ondersteund op verschillende browsers. Dit is belangrijk als je het Progressive Enhancement principe wilt toepassen op een website. Het onderzoek heb ik met behulp van [caniuse]("https://caniuse.com/") gedaan.
