@@ -25,3 +25,21 @@ C.i.U Score: `46.64%` wordt ondersteund door alle browsers waarvan het bij de re
 ### img
 C.i.U Score: `46.64%` wordt ondersteund door alle browsers waarvan het bij de rest onbekend is. Het lijkt mij dat de image element altijd wel zal werken. In de begindagen van het internet werden images namelijk ook gebruikt.
 
+
+## CSS
+
+### Flexbox
+C.I.U Score: `96.5%`
+Flexbox werkt niet op de eerste versies van internet explorer en opera. Met behulp van prefixes heeft flexbox gedeeltelijke ondersteuning op latere versies van internet explorer. In mijn project heb ik besloten om geen flexbox te gebruiken voor de layout maar om alle HTML elementen te positioneren met de css properties: position, float en margins. Deze worden namelijk wel op de eerste versies van internet explorer ondersteund.
+
+### text-align
+C.I.U Score: ` 94.13% `
+Voor het horizontaal centreren van tekst in een div heb ik gebruik gemaakt van `text-align:center`. Deze property werkt op alle browsers nieuw en oud.
+
+### transition
+C.I.U Score: ` 94.37% `
+Op de eerste versies van internet explorer, Firefox en Opera wordt transition niet ondersteund.
+
+### grid
+C.I.U Score: `93.53%`
+Op oude versies van alle browsers wordt grid nog niet ondersteund. Ik heb daarom gekozen om geen grid te gebruiken voor het positioneren.
