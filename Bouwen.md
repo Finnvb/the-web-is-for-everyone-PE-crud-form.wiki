@@ -3,4 +3,4 @@ Ik heb de `Cutting the Mustard`-[techniek](https://snugug.com/musings/modern-cut
 
 <img  width="500px" src="https://user-images.githubusercontent.com/26089533/166310029-0c114f45-42c3-4a1a-bdad-a2177248ca62.png">
 
-Ik heb ervoor gezorgd dat je altijd naar de  API kunt posten. Als Javascript bijvoorbeeld uitstaat wordt de request van de form via de server afgehandeld in plaats van via de client.
+Ik heb ervoor gezorgd dat je altijd naar de  API kunt posten. Als Javascript bijvoorbeeld uitstaat wordt de request van de form via de server afgehandeld in plaats van via de client. Ik heb voor de form drie states gemaakt: loading, succes en error state. De loading state zie je wanneer je de form pagina herlaad. De succes en error state zie je wanneer de post request van de form met succes wordt verstuurd of niet.
